@@ -5,8 +5,8 @@ ARG IMAGE=containers.intersystems.com/intersystems/iris-community:latest-em
 
 FROM ${IMAGE}
 
-#Create  "/opt/pex" directory and assign ownership to irisowner so it can write and compile Java classes,
-#fixing a permission denied issues.
+#Create "/opt/pex" directory and assign ownership to irisowner so it can write and compile Java classes,
+#fixing a permission denied issue.
 USER root
 RUN mkdir -p /opt/pex && chown ${ISC_PACKAGE_MGRUSER}:${ISC_PACKAGE_IRISGROUP} /opt/pex
 

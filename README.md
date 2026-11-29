@@ -1,7 +1,6 @@
 # Workshop: PEX
 This repository contains the materials and some examples you can use to learn the basic concepts of PEX (Production EXtension) in IRIS Interoperability. Also this repository has been tested with the following OSs:
 
-* Mac OS
 * Windows
 
 You can find more in-depth information in https://learning.intersystems.com.
@@ -69,7 +68,7 @@ docker cp iris:/usr/irissys/dev/java/lib/1.8/. java/lib
 
 ## (e). Make some changes
 * Make some changes on [FirstService.java](java/src/workshop/pex/FirstService.java), [FirstProcess.java](java/src/workshop/pex/FirstProcess.java) or [FirstOperation.java](java/src/workshop/pex/FirstOperation.java) (e.g. add some extra `LOGINFO`).
-* Re-compile using `docker-compose build` and run again.
+* Re-compile using `docker compose build` and run again.
 * Test your changes.
 
 # Explore more complex scenarios
