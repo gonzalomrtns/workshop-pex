@@ -7,9 +7,11 @@ import com.intersystems.enslib.pex.*;
  * Request: FirstMessage 
  * Response: FirstMessage containing the original value in uppercase 
  */
+@ClassMetadata(Description = "Custom Java Business Operation, transforms the message content to uppercase")
 public class FirstOperation extends BusinessOperation {
     
     /** Sample property that can be set from IRIS Management Portal */
+    @FieldMetadata(IsRequired = true,Description = "It is a sample property to demonstrate Java's properties are filled with the production's settings",Category = "Basic")
     public String CLIENTID;
 
     /** 

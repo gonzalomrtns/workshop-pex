@@ -40,7 +40,7 @@ docker cp iris:/usr/irissys/dev/java/lib/1.8/. java/lib
 
 ## (b). Test MessageRouter + FirstOperation
 * Click on `FirstOperation` Business Operation.
-* Examine the *Settings* tab, pay attention to: `Class Name` and `Remote Business Operation` section. What is the Java Gateway server that is being used?
+* Examine the *Settings* tab, pay attention to: `Class Name`,`Description` and `Basic parameters` section. What is the Java Gateway server that is being used?
 * Click on `MessageRouter` Business Process.
 * In the *Actions* tab, click on *Test*. In the *Request Type* choose `Ens.StringRequest` and enter some text in the *StringValue field*. Send the test message.
 * Inspect the resulting *Visual Trace*. 

@@ -8,9 +8,11 @@ import com.intersystems.enslib.pex.*;
  * Simple Business Service implemented in Java.
  * Sends a FirstMessage to TargetConfigName
  */
+@ClassMetadata(Description = "Custom Java Business Service, it sends a timestamp message")
 public class FirstService extends BusinessService {
     
     /** TargetConfigName: production element name where message will be sent to */
+    @FieldMetadata(IsRequired = true,Description = "It is defined the business host, which receive the message from the BS",Category = "Basic")
     public String TargetConfigName;
 
     /** 

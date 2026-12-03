@@ -58,6 +58,16 @@ RUN \
   # load & compile source code
   do $SYSTEM.OBJ.LoadDir("/tmp", "ck", , 1) \
   do ##class(%File).RemoveDirectoryTree("/tmp") \
+  # Register PEX components
+  #BusinessOperation
+  set sc = ##class(EnsLib.PEX.Utils).RegisterComponent("workshop.pex.FirstOperation","PEXJavaServer","",1,"FirstOperationProxy",0) \
+  if 'sc { do $SYSTEM.Status.DisplayError(sc) do ##class(%SYSTEM.Process).Terminate(, 1) } \
+  #BusinessProcess
+  set sc = ##class(EnsLib.PEX.Utils).RegisterComponent("workshop.pex.FirstProcess","PEXJavaServer","",1,"FirstProcessProxy",0) \
+  if 'sc { do $SYSTEM.Status.DisplayError(sc) do ##class(%SYSTEM.Process).Terminate(, 1) } \
+  #BusinessService
+  set sc = ##class(EnsLib.PEX.Utils).RegisterComponent("workshop.pex.FirstService","PEXJavaServer","",1,"FirstServiceProxy",0) \
+  if 'sc { do $SYSTEM.Status.DisplayError(sc) do ##class(%SYSTEM.Process).Terminate(, 1) } \
   # start production
   set production = "Workshop.PEX.FirstDemo.Production" \
   set ^Ens.Configuration("csp","LastProduction") = production \
