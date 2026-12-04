@@ -14,6 +14,7 @@ public class FirstProcess extends BusinessProcess {
     public String TargetConfigName;
 
     /** Timeout when sending a message to TargetConfigName  */
+    @FieldMetadata(IsRequired = true,Description = "Maximum time to wait for the response from TargetConfigName before the HasTimedOut timer fires. ISO 8601 duration format (e.g. PT10S = 10 seconds)",Category = "Basic")
     public String Timeout = "PT10S";
     
     /**

@@ -59,6 +59,19 @@ RUN \
   do $SYSTEM.OBJ.LoadDir("/tmp", "ck", , 1) \
   do ##class(%File).RemoveDirectoryTree("/tmp") \
   # Register PEX components
+  # EnsLib.PEX.Utils.RegisterComponent(pRemoteClassname, pLanguageServer, pCLASSPATHS, pOverwrite, pProxyClassname, pBounce)
+  # connects to the ELS, reads the remote class (its public properties and @FieldMetadata/@ClassMetadata
+  # annotations) and generates an ObjectScript proxy class that is used as ClassName in the production.
+  #   1) pRemoteClassname: full name of the Java class (package + class). Portal column "Remote Class Name".
+  #   2) pLanguageServer:  External Language Server used to call the remote code (PEXJavaServer created above).
+  #                        Its type (Java) is shown in the portal column "Language".
+  #   3) pCLASSPATHS:      extra jars/paths needed to load the class. Empty because FirstDemo.jar is already in
+  #                        the PEXJavaServer ClassPath.
+  #   4) pOverwrite:       1 = regenerate the proxy if it already exists, so changes in the Java properties
+  #                        (new settings, descriptions...) are applied on every build.
+  #   5) pProxyClassname:  name of the generated proxy class. Portal column "Proxy Name". Without a package,
+  #                        IRIS uses the default package User (e.g. User.FirstOperationProxy).
+  #   6) pBounce:          1 = restart the ELS before registering. 0 = not needed, the ELS has just been created.
   #BusinessOperation
   set sc = ##class(EnsLib.PEX.Utils).RegisterComponent("workshop.pex.FirstOperation","PEXJavaServer","",1,"FirstOperationProxy",0) \
   if 'sc { do $SYSTEM.Status.DisplayError(sc) do ##class(%SYSTEM.Process).Terminate(, 1) } \

@@ -11,7 +11,7 @@ import com.intersystems.enslib.pex.*;
 public class FirstOperation extends BusinessOperation {
     
     /** Sample property that can be set from IRIS Management Portal */
-    @FieldMetadata(IsRequired = true,Description = "It is a sample property to demonstrate Java's properties are filled with the production's settings",Category = "Basic")
+    @FieldMetadata(Description = "It is a sample property to demonstrate Java's properties are filled with the production's settings",Category = "Basic")
     public String CLIENTID;
 
     /** 

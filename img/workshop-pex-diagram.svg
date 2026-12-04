@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="400" viewBox="0 0 1040 400" font-family="Verdana, Arial, sans-serif" font-weight="bold">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" font-family="Verdana, Arial, sans-serif" font-weight="bold">
   <defs>
     <marker id="arrow-end" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#FFBF00"/>
@@ -8,28 +8,61 @@
     </marker>
   </defs>
 
-  <rect width="1040" height="400" fill="#FFFFFF"/>
+  <rect width="1040" height="560" fill="#FFFFFF"/>
 
   <!-- iris container -->
-  <rect x="8" y="8" width="1024" height="384" fill="#FFFFFF" stroke="#00B2A9" stroke-width="6"/>
-  <text x="520" y="58" text-anchor="middle" font-size="40" fill="#00B2A9">iris</text>
+  <rect x="8" y="8" width="1024" height="544" fill="#FFFFFF" stroke="#00B2A9" stroke-width="6"/>
+  <text x="520" y="54" text-anchor="middle" font-size="40" fill="#00B2A9">iris</text>
 
   <!-- Namespace + Production -->
-  <rect x="50" y="90" width="310" height="270" fill="#00ADA7"/>
-  <text x="205" y="138" text-anchor="middle" font-size="30" fill="#FFFFFF">Namespace</text>
-  <rect x="78" y="170" width="254" height="160" fill="#00D3CC"/>
-  <text x="205" y="258" text-anchor="middle" font-size="24" fill="#FFFFFF">Production</text>
+  <rect x="40" y="80" width="440" height="450" fill="#00ADA7"/>
+  <text x="260" y="118" text-anchor="middle" font-size="28" fill="#FFFFFF">Namespace USER</text>
+  <rect x="62" y="134" width="396" height="378" fill="#00D3CC"/>
+  <text x="260" y="166" text-anchor="middle" font-size="22" fill="#FFFFFF">Production</text>
+
+  <!-- Production items: PEX proxies -->
+  <rect x="82" y="186" width="356" height="66" fill="#FFFFFF"/>
+  <text x="100" y="214" font-size="18" fill="#2E2A8C">FirstService</text>
+  <text x="100" y="238" font-size="15" font-weight="normal" fill="#2E2A8C">User.FirstServiceProxy</text>
+
+  <rect x="82" y="266" width="356" height="66" fill="#FFFFFF"/>
+  <text x="100" y="294" font-size="18" fill="#2E2A8C">FirstProcess</text>
+  <text x="100" y="318" font-size="15" font-weight="normal" fill="#2E2A8C">User.FirstProcessProxy</text>
+
+  <rect x="82" y="346" width="356" height="66" fill="#FFFFFF"/>
+  <text x="100" y="374" font-size="18" fill="#2E2A8C">FirstOperation</text>
+  <text x="100" y="398" font-size="15" font-weight="normal" fill="#2E2A8C">User.FirstOperationProxy</text>
+
+  <!-- Production item: ObjectScript (no ELS) -->
+  <rect x="82" y="426" width="356" height="66" fill="#E6F7F6"/>
+  <text x="100" y="454" font-size="18" fill="#00807A">MessageRouter</text>
+  <text x="100" y="478" font-size="15" font-weight="normal" fill="#00807A">EnsLib.MsgRouter.RoutingEngine</text>
 
   <!-- External Language Server -->
-  <rect x="600" y="90" width="400" height="270" fill="#FFFFFF" stroke="#2E2A8C" stroke-width="5"/>
-  <text x="800" y="135" text-anchor="middle" font-size="30" fill="#2E2A8C">PEXJavaServer</text>
-  <text x="800" y="163" text-anchor="middle" font-size="16" font-weight="normal" fill="#2E2A8C">External Language Server (port 44445)</text>
-  <text x="800" y="186" text-anchor="middle" font-size="16" font-style="italic" fill="#2E2A8C">Instance level (%SYS)</text>
-  <text x="625" y="228" font-size="22" fill="#2E2A8C">&gt; JVM (JDK 11)</text>
-  <text x="625" y="265" font-size="22" fill="#2E2A8C">&gt; Java Gateway</text>
-  <text x="625" y="302" font-size="22" fill="#2E2A8C">&gt; FirstDemo.jar</text>
-  <text x="650" y="328" font-size="16" font-weight="normal" fill="#2E2A8C">(PEX components)</text>
+  <rect x="600" y="80" width="410" height="450" fill="#FFFFFF" stroke="#2E2A8C" stroke-width="5"/>
+  <text x="805" y="116" text-anchor="middle" font-size="28" fill="#2E2A8C">PEXJavaServer</text>
+  <text x="805" y="142" text-anchor="middle" font-size="16" font-weight="normal" fill="#2E2A8C">External Language Server (port 44445)</text>
+  <text x="805" y="164" text-anchor="middle" font-size="15" font-style="italic" font-weight="normal" fill="#2E2A8C">Instance level (%SYS) - JVM (JDK 11)</text>
 
-  <!-- Production <-> ELS -->
-  <path d="M345,255 C470,255 460,190 585,190" fill="none" stroke="#FFBF00" stroke-width="8" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <!-- FirstDemo.jar: remote classes -->
+  <rect x="622" y="176" width="366" height="264" fill="#EEEDF8" stroke="#2E2A8C" stroke-width="2"/>
+  <rect x="642" y="193" width="326" height="52" fill="#FFFFFF"/>
+  <text x="805" y="225" text-anchor="middle" font-size="17" fill="#2E2A8C">workshop.pex.FirstService</text>
+  <rect x="642" y="273" width="326" height="52" fill="#FFFFFF"/>
+  <text x="805" y="305" text-anchor="middle" font-size="17" fill="#2E2A8C">workshop.pex.FirstProcess</text>
+  <rect x="642" y="353" width="326" height="52" fill="#FFFFFF"/>
+  <text x="805" y="385" text-anchor="middle" font-size="17" fill="#2E2A8C">workshop.pex.FirstOperation</text>
+  <text x="805" y="430" text-anchor="middle" font-size="18" fill="#2E2A8C">FirstDemo.jar</text>
+
+  <!-- InterSystems libraries -->
+  <rect x="622" y="452" width="366" height="60" fill="#EEEDF8" stroke="#2E2A8C" stroke-width="2"/>
+  <text x="805" y="477" text-anchor="middle" font-size="15" fill="#2E2A8C">intersystems-utils-&lt;version&gt;.jar</text>
+  <text x="805" y="499" text-anchor="middle" font-size="14" font-weight="normal" fill="#2E2A8C">(PEX base classes)</text>
+
+  <!-- Proxy <-> remote class -->
+  <text x="540" y="182" text-anchor="middle" font-size="13" fill="#B38600">proxy</text>
+  <text x="540" y="198" text-anchor="middle" font-size="13" fill="#B38600">remote class</text>
+  <path d="M452,219 L628,219" fill="none" stroke="#FFBF00" stroke-width="6" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <path d="M452,299 L628,299" fill="none" stroke="#FFBF00" stroke-width="6" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <path d="M452,379 L628,379" fill="none" stroke="#FFBF00" stroke-width="6" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
 </svg>
