@@ -10,7 +10,7 @@ import com.intersystems.enslib.pex.*;
 public class FirstProcess extends BusinessProcess {
     
     /** TargetConfigName: production element name where message will be sent to */
-    @FieldMetadata(IsRequired = true,Description = "It is defined the business host, which receive the message from the BS",Category = "Basic")
+    @FieldMetadata(IsRequired = true,Description = "It is defined the business host which receives the message from the BP",Category = "Basic", DataType = "Ens.DataType.ConfigName")
     public String TargetConfigName;
 
     /** Timeout when sending a message to TargetConfigName  */

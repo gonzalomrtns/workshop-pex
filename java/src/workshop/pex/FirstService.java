@@ -12,7 +12,7 @@ import com.intersystems.enslib.pex.*;
 public class FirstService extends BusinessService {
     
     /** TargetConfigName: production element name where message will be sent to */
-    @FieldMetadata(IsRequired = true,Description = "It is defined the business host, which receive the message from the BS",Category = "Basic")
+    @FieldMetadata(IsRequired = true,Description = "It is defined the business host which receives the message from the BS",Category = "Basic", DataType = "Ens.DataType.ConfigName")
     public String TargetConfigName;
 
     /** 
